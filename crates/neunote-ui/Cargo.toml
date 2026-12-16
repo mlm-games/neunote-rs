@@ -11,8 +11,8 @@ neunote-engine = { path = "../neunote-engine" }
 neunote-midi = { path = "../neunote-midi" }
 neunote-pipeline = { path = "../neunote-pipeline" }
 
-repose-canvas = "0.31"
-repose-core = "0.31"
-repose-material = "0.31"
-repose-ui = "0.31"
+repose-canvas = "0.39"
+repose-core = "0.39"
+repose-material = "0.39"
+repose-ui = "0.39"
 web-time = "0.2"

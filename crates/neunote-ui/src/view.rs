@@ -2,6 +2,7 @@
 //! track list and piano roll, status line.
 
 use std::cell::{Cell, RefCell};
+use repose_core::{Dp, Sp};
 use std::collections::{BTreeSet, HashMap, HashSet};
 use std::path::PathBuf;
 use std::rc::Rc;

@@ -18,7 +18,7 @@ neunote-types = { path = "../../crates/neunote-types" }
 # Only its manifest reaches the web build; the cache and downloader are the
 # native-only halves.
 neunote-models = { path = "../../crates/neunote-models" }
-repose-platform = "0.31"
+repose-platform = "0.39"
 
 [target.'cfg(not(any(target_arch = "wasm32", target_os = "android")))'.dependencies]
 clipawl = { version = "0.4", features = ["async-io", "linux-wayland", "linux-x11"] }
@@ -32,7 +32,7 @@ cpal = "0.18"
 futures-lite = "2"
 game-utils = "0.4"
 log = "0.4"
-repose-core = "0.31"
+repose-core = "0.39"
 rlobkit-app-events = "0.6"
 rlobkit-dialogs = "0.6"
 winit = { version = "0.30", features = ["android-native-activity"] }
