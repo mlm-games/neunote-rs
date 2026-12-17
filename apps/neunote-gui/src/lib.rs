@@ -74,6 +74,7 @@ pub extern "C" fn android_main(app: winit::platform::android::activity::AndroidA
             left: insets.left,
             right: insets.right,
             ime_bottom: insets.ime_bottom,
+            corner_radius: 0.0,
         });
     });
 
