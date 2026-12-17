@@ -1,8 +1,8 @@
 //! The root view: state, the job, and the surfaces around it -- toolbar,
 //! track list and piano roll, status line.
 
-use std::cell::{Cell, RefCell};
 use repose_core::{Dp, Sp};
+use std::cell::{Cell, RefCell};
 use std::collections::{BTreeSet, HashMap, HashSet};
 use std::path::PathBuf;
 use std::rc::Rc;
